@@ -1,0 +1,19 @@
+# Frontend
+docentia-app/node_modules/
+docentia-app/.next/
+docentia-app/.env.local
+
+# Backend
+docentia-backend/venv/
+docentia-backend/__pycache__/
+docentia-backend/.env
+
+# Evitar Git de repos anteriores
+docentia-app/.git/
+docentia-backend/.git/
+
+# Generales
+.DS_Store
+
+# Ignorar scripts PowerShell
+*.ps1
